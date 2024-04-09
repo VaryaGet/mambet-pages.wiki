@@ -10,6 +10,7 @@
 | password |string| Пароль|
 | oldPassword | string | Старый пароль пользователя |
 | newPassword | string | Новый пароль пользователя |
+| firstLogin | boolean | Первый ли это вход пользователя |
 
 ## Профиль пользователя
 
@@ -80,9 +81,13 @@ POST /api/v1/profiles/sessions
     "password": "string"
 }
 200 OK
+{
+    "firstLogin": false
+}
+401 Unauthorized
 ```
 Выход
 ```http
 DELETE /api/v1/profiles/sessions
-204 No Content
+200 OK
 ```
