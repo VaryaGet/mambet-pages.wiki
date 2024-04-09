@@ -4,8 +4,8 @@
 | id | UID | Id пользователя в системе |
 | name | string | Имя пользователя |
 | lastName | string | Фамилия пользователя |
-| description | string | Описание профиля |
-| photo | string | Фотография профиля Base64String |
+| description | string | Описание профиля (nullable) |
+| photo | string | Фотография профиля Base64String (nullable)|
 | email | string | Емайл пользователя |
 | password |string| Пароль|
 | oldPassword | string | Старый пароль пользователя |
