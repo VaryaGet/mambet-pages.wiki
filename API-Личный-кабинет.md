@@ -24,6 +24,7 @@ GET /api/v1/profiles/{id}
     "photo": "string",
     "email": "string"
 }
+404 Not Found (no such user)
 ```
 Изменение данных профиля
 ```http
@@ -42,6 +43,8 @@ PUT /api/v1/profiles/{id}
     "photo": "string",
     "email": "string"
 }
+404 Not Found (no such user)
+401 Unauthorized
 ```
 
 Создание нового профиля
@@ -52,7 +55,9 @@ POST /api/v1/profiles
     "name": "string",
     "lastName": "string"
 }
-200 OK
+201 Created
+400 Bad Request (empty/null registration fields)
+409 Conflict (user with such email already exists)
 ```
 
 Изменение пароля
@@ -63,6 +68,8 @@ PATCH /api/v1/profiles/{id}
     "newPassword": "string"
 }
 200 OK
+400 Bad Request (empty/null registration fields)
+409 Conflict (old password same as new)
 ```
 
 Вход
@@ -77,5 +84,5 @@ POST /api/v1/profiles/sessions
 Выход
 ```http
 DELETE /api/v1/profiles/sessions
-200 OK
+204 No Content
 ```
