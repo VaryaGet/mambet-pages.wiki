@@ -13,7 +13,7 @@
 | Поле | Тип | Описание |
 | --- | --- |  --- | 
 | id | UID Pk| ID профиля |
-| userId | UId Fk | ID пользователя |
+| userId | UID Fk | ID пользователя |
 | name | string | Имя пользователя |
 | lastName | string | Фамилия |
 | description | string Null | Описание профиля |
