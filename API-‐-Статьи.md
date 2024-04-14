@@ -18,7 +18,6 @@
 | size | int | Количество статей на странице |
 
 ## HTTP запросы
-
 Получение данных о статье
 ```http
 GET /api/v1/articles/{id} 
@@ -67,4 +66,51 @@ GET /api/v1/articles?page=&size=
     }
   ]
 }
+```
+Создание новой статьи
+```http
+POST /api/v1/articles
+{
+  "title": "string",
+  "content": "string",
+  "image": "string",
+  "tags": [
+    "string"
+  ]
+}
+201 Created at GET /api/v1/articles/{id} 
+400 Bad Request (empty/null fields)
+401 Unauthorized
+```
+Редактирование статьи
+```http
+PUT /api/v1/articles/{id}
+{
+  "title": "string",
+  "content": "string",
+  "image": "string",
+  "tags": [
+    "string"
+  ]
+}
+200 OK 
+{
+  "title": "string",
+  "content": "string",
+  "image": "string",
+  "tags": [
+    "string"
+  ],
+  "views": 0,
+  "publishDate": "2023-04-14T08:30:00Z",
+  "author": {
+    "id": "string",
+    "name": "string",
+    "lastName": "string",
+    "photo": "string"
+  }
+}
+400 Bad Request (empty/null fields)
+401 Unauthorized
+403 Forbidden
 ```
