@@ -1,4 +1,5 @@
 ## Описание полей
+
 | Поле| Тип | Описание |
 | --- | --- | --- |
 | id | UID | Id статьи |
@@ -12,6 +13,9 @@
 | author.name | string | Имя автора |
 | author.lastName | string | Фамилия автора |
 | author.photo | string | Фотография автора Base64String (nullable)|
+| pagesCount | int | Количество страниц |
+| page | int | Запрашиваемая страница |
+| size | int | Количество статей на странице |
 
 ## HTTP запросы
 
@@ -22,17 +26,45 @@ GET /api/v1/articles/{id}
 {
   "title": "string",
   "content": "string",
-  "photo": "string",
+  "image": "string",
   "tags": [
     "string"
   ],
   "views": 0,
-  "publishDate": "2021-01-30T08:30:00Z",
+  "publishDate": "2023-04-14T08:30:00Z",
   "author": {
     "id": "string",
     "name": "string",
     "lastName": "string",
     "photo": "string"
   }
+}
+404 Not Found (no such article)
+```
+Получение списка статей
+```http
+GET /api/v1/articles?page=&size=
+200 OK
+{
+  "pagesCount": 10,
+  "articles": [
+    {
+      "id": "string",
+      "title": "string",
+      "content": "string",
+      "image": "string",
+      "tags": [
+        "string"
+      ],
+      "views": 0,
+      "publishDate": "2023-04-14T08:30:00Z",
+      "author": {
+        "id": "string",
+        "name": "string",
+        "lastName": "string",
+        "photo": "string"
+      }
+    }
+  ]
 }
 ```
