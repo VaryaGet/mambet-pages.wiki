@@ -18,6 +18,36 @@
 | size | int | Количество статей на странице |
 
 ## HTTP запросы
+Получение статей пользователя
+```http
+GET /api/v1/profiles/{profileId}/articles?page=&size=
+200 OK
+{
+  "pagesCount": 10,
+  "articles": [
+    {
+      "id": "string",
+      "title": "string",
+      "content": "string",
+      "image": "string",
+      "tags": [
+        "string"
+      ],
+      "views": 0,
+      "publishDate": "2023-04-14T08:30:00Z",
+      "author": {
+        "id": "string",
+        "name": "string",
+        "lastName": "string",
+        "photo": "string"
+      }
+    }
+  ]
+}
+404 Not Found (no such article)
+```
+
+
 Получение данных о статье
 ```http
 GET /api/v1/articles/{id} 
