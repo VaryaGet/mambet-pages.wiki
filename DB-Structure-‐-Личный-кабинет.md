@@ -4,7 +4,6 @@
 | --- | --- |  --- | 
 | id | UID Pk | ID пользователя |
 | email | string Unique | электронная почта |
-| salt | string | соль для хэширования пароля|
 | hashedPassword | string | хешированный пароль |
 | firstLogin | boolean | флаг первого входа пользователя (true - первый раз)|
 
