@@ -13,7 +13,7 @@
 | author.name | string | Имя автора |
 | author.lastName | string | Фамилия автора |
 | author.photo | string | Фотография автора Base64String (nullable)|
-| pagesCount | int | Количество страниц |
+| pagesCount | int | Общее количество страниц |
 | page | int | Запрашиваемая страница |
 | size | int | Количество статей на странице |
 
