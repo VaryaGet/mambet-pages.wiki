@@ -15,6 +15,7 @@ GET /api/v1/articles?page?size
 1. Пользователь перешел на страницу статьи по запросу GET /api/v1/articles/{articleId}
 2. Пользователь создал статью POST /api/v1/articles/
 3. Пользователь отредактировал статью PUT /api/v1/articles/{articleId}
-4. Получение списка статей пользователя GET /api/v1/profiles/{profileId}/articles?page=&size=
+4. Пользователь получил список статей GET /api/v1/articles?page=&size=
+5. Получение списка статей пользователя GET /api/v1/profiles/{profileId}/articles?page=&size=
 
 
