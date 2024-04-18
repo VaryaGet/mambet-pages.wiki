@@ -17,5 +17,7 @@ GET /api/v1/articles?page?size
 3. Пользователь отредактировал статью PUT /api/v1/articles/{articleId}
 4. Пользователь получил список статей GET /api/v1/articles?page=&size=
 5. Получение списка статей пользователя GET /api/v1/profiles/{profileId}/articles?page=&size=
+# Выход пользователя с сайта
+1. Пользователь выходит из профиля на сайте DELETE /api/v1/profiles/sessions
 
 
